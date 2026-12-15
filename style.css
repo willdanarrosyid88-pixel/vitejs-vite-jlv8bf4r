@@ -1,0 +1,222 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f8;
+  color: #333333;
+  line-height: 1.6;
+}
+
+
+header {
+  background: #8b0000; 
+  color: #ffffff;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 5px;
+}
+
+header p {
+  margin-top: 0;
+  opacity: 0.9;
+}
+
+
+nav {
+  background: #ffffff;
+  padding: 15px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+nav a {
+  text-decoration: none;
+  margin: 0 12px;
+  color: #8b0000;
+  font-weight: bold;
+  transition: color 0.2s ease-in-out;
+}
+
+nav a:hover {
+  color: #e60000;
+}
+
+
+main {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 10px 0;
+}
+
+
+section {
+  background: #ffffff; 
+  margin: 25px 0;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  border-left: 6px solid #8b0000; 
+}
+
+h2 {
+  color: #8b0000;
+  border-bottom: 2px solid #eeeeee;
+  padding-bottom: 10px;
+  margin-top: 0;
+}
+
+
+.profile {
+  text-align: center;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 15px auto;
+  border-radius: 50%;
+  background: #8b0000;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 35px;
+  font-weight: bold;
+  border: 3px solid #dfe5ec;
+}
+.avatar {
+  width: 150px;
+  height: 150px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+
+.cards,
+.dashboard,
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.card,
+.sensor {
+  background: #fcfcfc;
+  border: 1px solid #e2e6ea;
+  border-radius: 10px;
+  padding: 20px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.normal { border-left-color: #22c55e; }
+.warning { border-left-color: #f97316; }
+.danger { border-left-color: #ef4444; }
+
+@media (max-width: 720px) {
+  .container { grid-template-columns: 1fr; }
+}.warning {
+  border-color: #f97316;
+  background: #fff7ed;
+}
+
+
+
+.card:hover,
+.sensor:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+.card h3,
+.sensor h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #222222;
+}
+
+
+.status {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  background: #e9ecef;
+  color: #495057;
+  font-size: 0.85rem;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+
+.sensor {
+  text-align: center;
+}
+
+.sensor-value {
+  font-size: 32px;
+  font-weight: bold;
+  color: #8b0000;
+  margin-top: 10px;
+}
+
+
+footer {
+  margin-top: 40px;
+  text-align: center;
+  padding: 30px;
+  background: #8b0000;
+  color: #ffffff;
+}
+
+footer p {
+  margin: 5px 0;
+}
+.sensor {
+  padding: 16px;
+  margin: 10px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  background-color: white;
+  transition: background-color 0.3s ease;
+}
+
+/* Aktif ketika suhu mencapai 32°C */
+#statusCard.warning {
+  border: 2px solid #f97316;
+  background-color: #fff7ed;
+  color: #9a3412;
+}
+@media (max-width: 720px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}
+

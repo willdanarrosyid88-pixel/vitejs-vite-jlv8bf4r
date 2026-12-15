@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Engineering Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Muhammad Willdan Febri Nur Arrosyid</h1>
+        <p>Electrical Engineering Student</p>
+        <p>My Engineering Portfolio</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#interests">Interests</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#iot">IoT Dashboard</a>
+        <a href="#journal">Journal</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        
+        <div class="avatar">
+            <img
+                src="fotoku.jpg"
+                alt="Foto Muhammad Willdan Febri Nur Arrosyid"
+            >
+        </div>
+
+        
+        <section id="about">
+            <h2>About Me</h2>
+
+            <p>
+                Halo. Saya Muhammad Willdan Febri Nur Arrosyid,
+                mahasiswa Program Studi Teknik Elektro.
+            </p>
+
+            <p>
+                Saya tertarik mempelajari teknologi, sistem elektronik,
+                pemrograman web, dan Internet of Things.
+            </p>
+        </section>
+
+        
+        <section id="interests">
+            <h2>My Engineering Interests</h2>
+
+            <ul>
+                <li>Internet of Things</li>
+                <li>Electronics</li>
+                <li>Web Development</li>
+                <li>Automation</li>
+            </ul>
+        </section>
+
+        
+        <section id="skills">
+            <h2>My Skills</h2>
+
+            <div class="cards">
+                <div class="card">
+                    <h3>Electronics</h3>
+                    <p>Basic electronic circuits and measurements.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Programming</h3>
+                    <p>Currently learning web programming.</p>
+                </div>
+
+                <div class="card">
+                    <h3>IoT</h3>
+                    <p>Currently learning connected devices.</p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <div class="cards">
+                <div class="card">
+                    <h3>Project 01</h3>
+                    <p>Personal Engineering Portfolio</p>
+                    <span class="status">In Progress</span>
+                </div>
+
+                <div class="card">
+                    <h3>Project 02</h3>
+                    <p>Coming Soon</p>
+                    <span class="status">Not Started</span>
+                </div>
+
+                <div class="card">
+                    <h3>Project 03</h3>
+                    <p>Coming Soon</p>
+                    <span class="status">Not Started</span>
+                </div>
+
+                <div class="card">
+                    <h3>Final Project</h3>
+                    <p>Connected IoT System</p>
+                    <span class="status">Future Project</span>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="iot" class="section-card">
+            <h2>IoT Monitoring Dashboard</h2>
+
+            <p class="section-description">
+                Data cuaca terkini untuk wilayah sekitar Malang.
+            </p>
+
+            <div class="cards">
+                <div class="sensor">
+                    <h3>Temperature</h3>
+                    <p id="temperatureValue">-- °C</p>
+                </div>
+
+                <div class="sensor">
+                    <h3>Humidity</h3>
+                    <p id="humidityValue">-- %</p>
+                </div>
+
+                <div class="sensor" id="weatherCard">
+                    <h3>System Status</h3>
+                    <p id="systemStatus">WAITING</p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="electrical" class="section-card">
+            <h2>Electrical Input</h2>
+
+            <div class="panel">
+                <label for="voltageInput">Voltage (V)</label>
+                <input
+                    id="voltageInput"
+                    type="number"
+                    placeholder="220"
+                    min="0"
+                    step="any"
+                >
+
+                <label for="currentInput">Current (A)</label>
+                <input
+                    id="currentInput"
+                    type="number"
+                    placeholder="2.5"
+                    min="0"
+                    step="any"
+                >
+
+                <div class="button-group">
+                    <button id="calculateButton" type="button">
+                        Calculate Power
+                    </button>
+
+                    <button
+                        id="resetButton"
+                        class="secondary"
+                        type="button"
+                    >
+                        Reset
+                    </button>
+                </div>
+            </div>
+
+            
+            <div class="panel dashboard-card" id="powerCard">
+                <h2>Power Dashboard</h2>
+
+                <p>
+                    Voltage:
+                    <span id="voltageValue">--</span> V
+                </p>
+
+                <p>
+                    Current:
+                    <span id="currentValue">--</span> A
+                </p>
+
+                <p>
+                    Power:
+                    <span id="powerValue">--</span> W
+                </p>
+
+                <p>
+                    Load Status:
+                    <span id="statusValue">WAITING</span>
+                </p>
+            </div>
+        </section>
+
+        
+        <section id="journal">
+            <h2>Learning Journal</h2>
+
+            <div class="card">
+                <h3>Week 03 — Introduction to HTML</h3>
+
+                <p><strong>Today I learned:</strong></p>
+                <p>
+                    Hari ini saya mempelajari konsep dasar website dan HTML.
+                </p>
+
+                <p><strong>New terms:</strong></p>
+                <ul>
+                    <li>HTML</li>
+                    <li>Tag</li>
+                    <li>Element</li>
+                    <li>Attribute</li>
+                </ul>
+
+                <p><strong>My challenge:</strong></p>
+                <p>
+                    Tuliskan kendala yang ditemukan selama praktikum.
+                </p>
+            </div>
+        </section>
+
+        
+        <section id="contact">
+            <h2>Contact</h2>
+
+            <p>Email: willdanarrosyid88@email.com</p>
+            <p>GitHub: belum tersedia</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>My Engineering Portfolio</p>
+        <p>Rekayasa Internet dan Web — Teknik Elektro</p>
+    </footer>
+</body>
+</html>
+```
